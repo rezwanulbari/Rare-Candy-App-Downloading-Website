@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Your Rare Candy Profile</title>
+    <link rel="icon" type="image/x-icon" href="https://rarecandy.com/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'candy-pink': '#FF5E8A',
+                        'candy-blue': '#00C2FF',
+                        'candy-purple': '#8A2BE2',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #CBF062 0%, #00C2FF 50%, #F993E9 100%);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm py-4 px-4 lg:px-8">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a style="color:#4E5EF9" href="index.html" class="text-2xl font-bold text-candy-pink">Rare Candy</a>
+            <a href="#download" class="download-btn bg-candy-pink text-white font-semibold py-2 px-4 rounded-lg flex items-center justify-center">
+                <i data-feather="download" class="mr-2"></i>
+                Get the App
+            </a>
+        </div>
+    </nav>
+
+    <!-- Profile Creation -->
+    <main class="max-w-4xl mx-auto py-12 px-4">
+        <div class="text-center mb-12">
+            <h1 style="color:#4E5E" class="text-3xl lg:text-4xl font-bold mb-4">Create Your Collector Profile</h1>
+            <p style="color:#FFF" class="text-lg text-gray-600">Start showcasing your collection to thousands of collectors worldwide.</p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-2">
+                <!-- Form Section -->
+                <div class="p-8 lg:p-12">
+                    <form>
+                        <div class="space-y-6">
+                            <!-- Profile Picture -->
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Profile Picture</label>
+                                <div class="flex items-center">
+                                    <div class="w-16 h-16 rounded-full bg-gray-200 flex items-center justify-center overflow-hidden">
+                                        <i data-feather="user" class="text-gray-400 w-8 h-8"></i>
+                                    </div>
+                                    <button type="button" class="ml-4 bg-gray-100 hover:bg-gray-200 text-gray-700 py-2 px-4 rounded-lg text-sm font-medium transition">
+                                        Upload Photo
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Basic Info -->
+                            <div>
+                                <label for="username" class="block text-sm font-medium text-gray-700 mb-2">Username</label>
+                                <input type="text" id="username" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-candy-blue focus:border-transparent" placeholder="collector123">
+                            </div>
+
+                            <div>
+                                <label for="bio" class="block text-sm font-medium text-gray-700 mb-2">Bio</label>
+                                <textarea id="bio" rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-candy-blue focus:border-transparent" placeholder="Tell us about your collection..."></textarea>
+                            </div>
+
+                            <!-- Collection Type -->
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Collection Focus</label>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <button type="button" class="py-2 px-4 border border-gray-300 rounded-lg text-sm font-medium hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-candy-blue">
+                                        Comics
+                                    </button>
+                                    <button type="button" class="py-2 px-4 border border-gray-300 rounded-lg text-sm font-medium hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-candy-blue">
+                                        Toys
+                                    </button>
+                                    <button type="button" class="py-2 px-4 border border-gray-300 rounded-lg text-sm font-medium hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-candy-blue">
+                                        Cards
+                                    </button>
+                                    <button type="button" class="py-2 px-4 border border-gray-300 rounded-lg text-sm font-medium hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-candy-blue">
+                                        Memorabilia
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Social Links -->
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Social Links (Optional)</label>
+                                <div class="space-y-3">
+                                    <div class="flex items-center">
+                                        <div class="bg-gray-100 p-3 rounded-l-lg">
+                                            <i data-feather="instagram" class="text-gray-500"></i>
+                                        </div>
+                                        <input type="text" class="flex-1 px-4 py-3 border-t border-b border-r border-gray-300 rounded-r-lg focus:ring-2 focus:ring-candy-blue focus:border-transparent" placeholder="Instagram">
+                                    </div>
+                                    <div class="flex items-center">
+                                        <div class="bg-gray-100 p-3 rounded-l-lg">
+                                            <i data-feather="twitter" class="text-gray-500"></i>
+                                        </div>
+                                        <input type="text" class="flex-1 px-4 py-3 border-t border-b border-r border-gray-300 rounded-r-lg focus:ring-2 focus:ring-candy-blue focus:border-transparent" placeholder="Twitter">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Submit -->
+                            <div class="pt-4">
+                                <button type="submit" class="w-full bg-candy-pink text-white font-semibold py-3 px-6 rounded-lg hover:bg-opacity-90 transition">
+                                    Create Profile
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Preview Section -->
+                <div class="bg-gray-50 p-8 lg:p-12 flex flex-col items-center justify-center">
+                    <div class="w-full max-w-xs bg-white rounded-xl shadow-md overflow-hidden">
+                        <div class="h-32 bg-gradient-to-r from-candy-pink to-candy-blue"></div>
+                        <div class="p-6 -mt-16">
+                            <div class="flex justify-center">
+                                <div class="w-24 h-24 rounded-full border-4 border-white bg-gray-200 flex items-center justify-center overflow-hidden shadow-lg">
+                                    <i data-feather="user" class="text-gray-400 w-12 h-12"></i>
+                                </div>
+                            </div>
+                            <div class="mt-4 text-center">
+                                <h3 class="font-bold text-lg">@username</h3>
+                                <p class="text-gray-600 text-sm mt-1">Your bio will appear here</p>
+                            </div>
+                            <div class="mt-6 flex justify-center space-x-4">
+                                <div class="text-center">
+                                    <div class="font-bold">0</div>
+                                    <div class="text-xs text-gray-500">Items</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="font-bold">0</div>
+                                    <div class="text-xs text-gray-500">Followers</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="font-bold">0</div>
+                                    <div class="text-xs text-gray-500">Trades</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 text-center">
+                        <p class="text-gray-600 mb-4">Your profile will look like this preview.</p>
+                        <p class="text-sm text-gray-500">Complete your profile later in the app with photos and collection details.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- App Download CTA -->
+    <section id="download" class="gradient-bg text-white py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-4">Take Your Profile to the Next Level</h2>
+            <p class="mb-8 opacity-90">Download the Rare Candy app to add photos, track values, and connect with collectors.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#" class="bg-white text-candy-pink font-semibold py-3 px-6 rounded-lg flex items-center justify-center">
+                    <i data-feather="apple" class="mr-2"></i>
+                    App Store
+                </a>
+                <a href="#" class="bg-white text-candy-blue font-semibold py-3 px-6 rounded-lg flex items-center justify-center">
+                    <i data-feather="download" class="mr-2"></i>
+                    Google Play
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-12 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div  class="mb-6 md:mb-0">
+                    <div style="color:#4E5EF9" class="text-2xl font-bold text-candy-pink mb-2">Rare Candy</div>
+                    <p class="text-gray-600">For collectors, by collectors.</p>
+                </div>
+                
+                <div class="flex space-x-8">
+                    <a href="#" class="text-gray-600 hover:text-candy-pink">Privacy</a>
+                    <a href="#" class="text-gray-600 hover:text-candy-pink">Terms</a>
+                    <a href="#" class="text-gray-600 hover:text-candy-pink">Help</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

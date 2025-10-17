@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rare Candy - Collect. Connect. Celebrate.</title>
+    <link rel="icon" type="image/x-icon" href="https://rarecandy.com/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'candy-pink': '#FF5E8A',
+                        'candy-blue': '#00C2FF',
+                        'candy-purple': '#8A2BE2',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #CBF062 0%, #00C2FF 50%, #F993E9 100%);
+        }
+        .download-btn {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        .feature-card {
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+  <nav class="fixed top-0 left-0 w-full z-50 bg-transparent py-6 px-8 flex justify-between items-center">
+        <div style="color:#FFF" class="text-xl tracking-widest"><a href="index.html" class="nav-link"><img src="https://cdn.prod.website-files.com/67054f1f2ce667a468610266/67054ff93ccc172b03803a74_rare-candy-logo_icon.png"></a></div>
+        <div style="color:#FFF" class="hidden md:flex space-x-8">
+            <a style="color:#000" href="#" class="nav-link">SHOP</a>
+            <a style="color:#000" href="#" class="nav-link">AUCTION</a>
+            <a style="color:#000" href="#" class="nav-link">SELL WITH US</a>
+            <a style="color:#000" href="create-profile.html" class="nav-link">CREAT-PROFILE</a>
+        </div>
+        
+    </nav>
+    <!-- Floating Download Button (Mobile) -->
+    <div class="lg:hidden fixed bottom-6 right-6 z-50">
+        <a href="#download" class="bg-candy-pink text-white rounded-full p-4 shadow-xl flex items-center justify-center">
+            <i data-feather="download"></i>
+        </a>
+    </div>
+    
+    
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20 lg:py-32 px-4">
+      
+        <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center">
+            <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                <h1 class="text-4xl lg:text-5xl font-bold mb-6">Collect. Connect.<br>Celebrate with Rare Candy</h1>
+                <p class="text-xl mb-8 opacity-90">The ultimate app for collectors to showcase, trade, and connect over their prized possessions.</p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#download" class="download-btn bg-white text-candy-pink font-semibold py-3 px-6 rounded-lg flex items-center justify-center">
+                        <i data-feather="download" class="mr-2"></i>
+                        Download Now
+                    </a>
+                    <a href="create-profile.html" class="download-btn bg-transparent border-2 border-white text-white font-semibold py-3 px-6 rounded-lg flex items-center justify-center">
+                        <i data-feather="user" class="mr-2"></i>
+                        Create Profile
+                    </a>
+                </div>
+            </div>
+            <div class="lg:w-1/2 relative">
+                <img src="https://cdn.prod.website-files.com/67054f1f2ce667a468610266/6752393332367810b8233554_Android%20%2B%20Apple%20-%20Hero%20Banner%20-%20Desktop-p-800.jpg" alt="Rare Candy App Screenshot" class="rounded-2xl shadow-2xl border-8 border-white">
+                <div class="absolute -bottom-6 -right-6 bg-white rounded-full p-4 shadow-lg">
+                    <div class="text-candy-pink text-center">
+                        <div class="text-2xl font-bold">4.9 ★</div>
+                        <div class="text-sm">App Store</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 px-4 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-16">Why Collectors Love Rare Candy</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-md">
+                    <div class="text-candy-blue mb-4">
+                        <i data-feather="image" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Showcase Your Collection</h3>
+                    <p class="text-gray-600">Beautiful digital displays for your prized possessions with high-quality images and detailed descriptions.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-md">
+                    <div class="text-candy-pink mb-4">
+                        <i data-feather="users" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Connect With Collectors</h3>
+                    <p class="text-gray-600">Join a community of passionate collectors, share stories, and discover rare finds from around the world.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-md">
+                    <div class="text-candy-purple mb-4">
+                        <i data-feather="repeat" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Trade & Track Value</h3>
+                    <p class="text-gray-600">Secure trading system with verified users and real-time value tracking for your collectibles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Screenshots -->
+    <section class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 style="color: #FFF" class="text-3xl font-bold text-center mb-16">See Rare Candy in Action</h2>
+            <div class="flex flex-col lg:flex-row gap-8 items-center justify-center">
+                <img src="https://cdn.prod.website-files.com/67054f1f2ce667a468610266/6744e9778ccab7b16b4373af_scanner.jpg" alt="App Screen 1" class="rounded-lg shadow-lg w-full max-w-xs">
+                <img src="https://cdn.prod.website-files.com/67054f1f2ce667a468610266/670942b09cbc53a767c99f85_profile.jpg" alt="App Screen 2" class="rounded-lg shadow-lg w-full max-w-xs hidden md:block">
+                <img src="https://cdn.prod.website-files.com/67054f1f2ce667a468610266/67093fbf2f0365529854a7a7_store.jpg" alt="App Screen 3" class="rounded-lg shadow-lg w-full max-w-xs hidden lg:block">
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 px-4 bg-candy-blue text-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-16">What Our Community Says</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">★★★★★</div>
+                    </div>
+                    <p class="mb-4 italic">"I've connected with collectors worldwide and found pieces I've been searching for years!"</p>
+                    <div class="flex items-center">
+                        <img src="http://static.photos/people/80x80/1" alt="User" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <div class="font-semibold">Jamie R.</div>
+                            <div class="text-sm opacity-80">Collector since 2021</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">★★★★★</div>
+                    </div>
+                    <p class="mb-4 italic">"The trading system is so secure - I never worry about scams. Plus the community is amazing."</p>
+                    <div class="flex items-center">
+                        <img src="http://static.photos/people/80x80/2" alt="User" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <div class="font-semibold">Alex T.</div>
+                            <div class="text-sm opacity-80">Vintage Toy Collector</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">★★★★★</div>
+                    </div>
+                    <p class="mb-4 italic">"Finally an app that understands collectors. The display options make my collection look museum-worthy."</p>
+                    <div class="flex items-center">
+                        <img src="http://static.photos/people/80x80/3" alt="User" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <div class="font-semibold">Morgan K.</div>
+                            <div class="text-sm opacity-80">Comic Book Enthusiast</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section id="download" class="py-20 px-4 bg-gray-900 text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready to Elevate Your Collection?</h2>
+            <p class="text-xl mb-8 opacity-90">Join thousands of collectors in the Rare Candy community today.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#" class="download-btn bg-candy-pink text-white font-semibold py-3 px-6 rounded-lg flex items-center justify-center">
+                    <i data-feather="apple" class="mr-2"></i>
+                    App Store
+                </a>
+                <a href="#" class="download-btn bg-candy-blue text-white font-semibold py-3 px-6 rounded-lg flex items-center justify-center">
+                    <i data-feather="download" class="mr-2"></i>
+                    Google Play
+                </a>
+                <a href="/create-profile" class="download-btn bg-transparent border-2 border-white text-white font-semibold py-3 px-6 rounded-lg flex items-center justify-center">
+                    <i data-feather="user" class="mr-2"></i>
+                    Web Profile
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-12 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+              
+                <div class="mb-6 md:mb-0">
+                    <div style="color:#4E5EF9" class="text-2xl font-bold text-candy-pink mb-2">Rare Candy</div>
+                    <p class="text-gray-600">For collectors, by collectors.</p>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row gap-8">
+                    <div>
+                        <h4 class="font-semibold mb-3">Product</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-600 hover:text-candy-pink">Features</a></li>
+                            <li><a href="#download" class="text-gray-600 hover:text-candy-pink">Download</a></li>
+                            <li><a href="/create-profile" class="text-gray-600 hover:text-candy-pink">Create Profile</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold mb-3">Company</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-600 hover:text-candy-pink">About</a></li>
+                            <li><a href="#" class="text-gray-600 hover:text-candy-pink">Careers</a></li>
+                            <li><a href="#" class="text-gray-600 hover:text-candy-pink">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold mb-3">Connect</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-600 hover:text-candy-pink"><i data-feather="instagram"></i></a>
+                            <a href="#" class="text-gray-600 hover:text-candy-pink"><i data-feather="twitter"></i></a>
+                            <a href="#" class="text-gray-600 hover:text-candy-pink"><i data-feather="facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-200 mt-12 pt-8 text-center text-gray-500 text-sm">
+                <p>© 2025 | Rare Candy | All rights reserved. | Developed by: Rezwan Ul Bari</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
